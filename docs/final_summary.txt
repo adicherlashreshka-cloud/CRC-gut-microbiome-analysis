@@ -1,0 +1,32 @@
+PROJECT: Colorectal cancer-associated gut microbiome
+RUN: ERR15198503
+
+Raw read pairs: 5715839
+Trimmed read pairs: 5563597
+Non-host read pairs: 5560284
+Raw Q30: 96.46%
+Trimmed Q30: 97.29%
+Assembled contigs: 118676
+Assembly length: 127591758 bp
+Assembly N50: 1569 bp
+Contig mapping rate: 86.42%
+Recovered genome bins: 30
+High-completeness candidates: 6
+Medium-quality candidates: 9
+Low-quality bins: 15
+Selected MAGs: 15
+Annotated MAGs: 15
+Predicted coding sequences: 30181
+Predicted defence systems: 83
+Distinct defence system types: 44
+MAGs with predicted defence systems: 12
+Completed R graphs: 4
+Taxonomic classification: Completed
+
+Bacterial MAGs: 14
+Archaeal MAGs: 1
+Distinct species-level labels: 14
+ANI range: 96.49-99.64%
+ENA MD5 verification: Passed
+Archaeal reannotation: Completed
+Integrated results: 15 rows, 22 columns

@@ -1,0 +1,16 @@
+"MAG","Completeness","Contamination","Completeness_Model_Used","Translation_Table_Used","Coding_Density","Contig_N50","Average_Gene_Length","Genome_Size","GC_Content","Total_Coding_Sequences","Total_Contigs","Max_Contig_Length","Additional_Notes","CDS","Systems"
+"bin.7",99.94,2.81,"Neural Network (Specific Model)",11,0.892,35220,332.914809092915,5066576,0.42,4531,236,194993,"None",4386,20
+"bin.1",99.77,3.1,"Neural Network (Specific Model)",11,0.911,149260,391.985122637716,6416878,0.42,4974,71,486174,"None",4991,16
+"bin.5",96.71,1.69,"Gradient Boost (General Model)",11,0.881,30670,306.298057259714,2036034,0.62,1956,112,99742,"None",1961,7
+"bin.10",94.05,0.24,"Neural Network (Specific Model)",11,0.903,21734,309.756087981147,2616378,0.38,2546,167,79257,"None",2449,6
+"bin.14",91.22,0.7,"Neural Network (Specific Model)",11,0.841,14422,331.314590402327,2433740,0.57,2063,215,44171,"None",2060,0
+"bin.26",90.1,0.3,"Gradient Boost (General Model)",11,0.9,65418,301.821059431525,1555510,0.49,1548,35,200478,"None",1519,1
+"bin.22",85.6,0.09,"Neural Network (Specific Model)",11,0.905,7673,287.596354166667,1826665,0.31,1920,280,31449,"None",1820,11
+"bin.13",76.09,0.19,"Neural Network (Specific Model)",11,0.88,162389,311.521099744246,1657010,0.46,1564,21,257510,"None",1560,3
+"bin.16",75.51,0.13,"Neural Network (Specific Model)",11,0.909,6836,328.297284859641,2351840,0.6,2173,394,22319,"None",1999,0
+"bin.24",70.77,1.29,"Gradient Boost (General Model)",11,0.875,7899,277.33360455655,1166987,0.47,1229,171,54556,"None",1175,6
+"bin.11",68.3,0.17,"Neural Network (Specific Model)",11,0.9,5939,280.94050802139,1399268,0.62,1496,261,17977,"None",1393,1
+"bin.25",66.34,0.26,"Gradient Boost (General Model)",11,0.902,189021,317.232198142415,1021238,0.42,969,14,241282,"None",965,1
+"bin.21",56.7,0.11,"Gradient Boost (General Model)",11,0.891,4152,275.587511825922,978538,0.49,1057,237,11659,"None",892,0
+"bin.18",55,0.06,"Neural Network (Specific Model)",11,0.906,216148,323.318518518519,1730688,0.43,1620,16,271834,"None",1634,9
+"bin.29",50.88,0.8,"Neural Network (Specific Model)",11,0.889,163727,345.286237188873,1589004,0.43,1366,19,366127,"None",1377,2

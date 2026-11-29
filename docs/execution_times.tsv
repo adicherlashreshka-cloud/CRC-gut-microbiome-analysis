@@ -1,0 +1,12 @@
+Process	Duration
+fastp	1m 17s
+MEGAHIT assembly	1h 31m 51s
+Contig indexing	4m 11s
+Contig mapping	21m 30s
+Coverage calculation	7.626s
+CheckM2 initial analysis	44m 14s
+Prokka annotation	40m 32s
+DefenseFinder analysis	5m 47s
+scikit-learn correction	19.546s
+CheckM2 verification	2m 51s
+Prokka archaeal reannotation	1m 6s
